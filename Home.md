@@ -1,7 +1,7 @@
 # Welcome to the wechat wiki!
 ### 导入包
 ```
-composer require 
+composer require fonggree/wechat
 ```
 ### 可参考模板文件 进行使用index.php
 ### use JSSDK 
